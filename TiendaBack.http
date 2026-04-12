@@ -1,0 +1,6 @@
+@TiendaBack_HostAddress = http://localhost:5078
+
+GET {{TiendaBack_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
